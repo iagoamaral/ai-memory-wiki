@@ -1,0 +1,20 @@
+# Excluir credenciais, tokens e arquivos de runtime/índice local
+*.env
+*.key
+auth-token
+auth-header
+auth.json
+auth-tokens/
+*.sqlite
+*.sqlite-*
+*.lock
+*.lock.holder
+db/
+models/
+logs/
+raw/
+hook-spool/
+hook-state/
+backfill-state/
+briefed/
+*.log
